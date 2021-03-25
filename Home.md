@@ -6,4 +6,4 @@ items - List of items
 
 Blocks - List of blocks
 
-Planned - Things i want to Add or change/nerf
+[Planned](https://github.com/Knalli65HD/PowderandmoreRemastered/wiki/Planned) - Things i want to Add or change/nerf
