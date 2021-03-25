@@ -1,16 +1,16 @@
 Here's a list of Everything i want to Add / change
 
-Added:
+**Added:**
 
 Brass
 
-must be nerfed:
+**must be nerfed:**
 
 Shotgun - Issue Can onesshot Iron golems
 
 Diamond Drill - Issue mines blocks to fast
 
-Next update:
+**Next update:**
 
 Extronium
 
