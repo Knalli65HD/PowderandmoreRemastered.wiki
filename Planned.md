@@ -10,7 +10,7 @@ Shotgun - Issue Can onesshot Iron golems
 
 Diamond Drill - Issue mines blocks to fast
 
-**Next update:**
+**Next update:(The Wasted and The Void)**
 
 Extronium
 
